@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #f0f0f0;
+    margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #C71585;
+    color: white;
+    text-align: center;
+    padding: 1%;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+}
+
+nav div {
+    flex: 1; 
+    background-color: #FF1493;
+    color: white;
+    text-align: center;
+    padding: 1%;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap; /* permite várias linhas */
+    gap: 10px; /* espaçamento entre os blocos */
+    padding: 0.5%;
+    background-color: #f0f0f0;
+}
+
+.bloco {
+    flex: 1 1 calc(50% - 10px); 
+    /* ocupa metade da largura menos o gap */
+    background-color: #FF69B4;
+    padding: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}

@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* LAYOUT PRINCIPAL */
+body {
+  color: aliceblue;
+  display: flex;
+}
+
+/* MENU LATERAL*/
+.menu {
+  width: 200px;
+  background: #4B0082;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* ÁREA PRINCIPAL */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 0.5%;
+}
+
+/* HEADER*/
+.header {
+  background: #8A2BE2;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/*LINHA DOS 3 BLOCOS */
+.blocos3 {
+  display: flex;
+  gap: 10px;
+  margin-right: 0.5%;
+  margin-left: 0.5%;
+}
+
+.box-small {
+  flex: 1;
+  background: #9932CC;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ÁREA DE BAIXO 2 BLOCOS) */
+.blocos2 {
+  display: flex;
+  margin-right: 0.5%;
+  margin-left: 0.5%;
+  gap: 10px;
+  flex: 1;
+}
+
+/* bloco maior */
+.box-big {
+  flex: 2;
+  background: #BA55D3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* bloco menor*/
+.box-small-right {
+  flex: 1;
+  background: #A020F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
